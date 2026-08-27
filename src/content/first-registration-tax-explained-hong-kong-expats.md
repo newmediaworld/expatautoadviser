@@ -68,7 +68,7 @@ Hong Kong has run various EV concession schemes to shift the fleet towards elect
 What that means in practice:
 
 - **Private EVs registered on or after 1 April 2026:** full FRT, no concession.
-- **Private EVs registered before 31 March 2026:** eligible for the general ~HK$58,500 concession and, where applicable, the "One-for-One" Replacement Scheme (up to ~HK$172,500 if you scrapped a qualifying old ICE vehicle owned for 3+ years). These figures applied to the 1 April 2024 – 31 March 2026 window and are now closed for private cars.
+- **Private EVs registered before 31 March 2026:** eligible for the general HK$58,500 concession and, where applicable, the "One-for-One" Replacement Scheme (up to HK$172,500). The OfO eligibility test is on the scrapped car, not simply on how long you owned it: the old private car must have been **first registered in Hong Kong for at least 6 years**, you must have been its registered owner **continuously for 18 months or more**, and it must have been licensed for at least 10 of the previous 12 months. Note also that an e-PC with a taxable value above HK$500,000 never qualified for the concession at all. These arrangements are now closed for private cars.
 - **Transitional arrangement** for buyers caught mid-order: per the 2026-27 Budget (announced 25 February 2026), private EVs **ordered on or before 25 February 2026** (with documented order or HK-shipping arrangement) retain the concession if first registered and the FRT application is submitted by **24 February 2027**. This was a one-off concession to protect customers who'd already committed under the old rules; it does not apply to orders placed after 25 Feb 2026.
 - **Commercial EVs, electric motorcycles, and electric motor tricycles:** FRT waivers continue until 31 March 2028 (per Transport Department, 2026 Budget).
 
@@ -135,7 +135,7 @@ _**Affiliate disclosure:** We work with a small number of vetted partners whose 
 No. It's a statutory tax. The taxable value is set by the Transport Department based on published retail price and can be challenged on technical grounds, but the rate itself is fixed.
 
 **Does FRT apply to motorcycles?**
-Yes. Motor cycles and motor tricycles are taxed at a flat 35% of taxable value — there are no bands, unlike private cars.
+Petrol motor cycles and motor tricycles are taxed at a flat 35% of taxable value — there are no bands, unlike private cars. **Electric** motor cycles and motor tricycles are different: their FRT is waived in full until 31 March 2028, so a new electric motorcycle registered before that date pays no first registration tax at all. The same waiver covers electric commercial vehicles. Source: [Transport Department, FRT Concessions for Electric Vehicles](https://www.td.gov.hk/en/public_services/licences_and_permits/vehicle_first_registration/new_frt_concessions_for_electric_vehicles_2018/index.html).
 
 **Can I finance FRT?**
 Most Hong Kong auto loans cover the all-in price including FRT. LTV caps are less restrictive than Singapore's — typically 60–70% of the all-in price, subject to affordability checks.
@@ -150,4 +150,4 @@ Diplomatic and consular vehicles have exemptions under specific circumstances. C
 
 *Related guides: Buying a Car in Hong Kong as an Expat | Car Insurance in Hong Kong for Expats | Converting Your Overseas Driving Licence in Hong Kong*
 
-*Last updated: August 2026 | FRT rates, registration fee and vehicle licence fees verified against Transport Department sources (TD341 Rev. 2/2026 and the FRT rate table in the TD importation guidelines), 5 August 2026*
+*Last updated: 27 August 2026 | FRT rates, registration fee and vehicle licence fees verified against Transport Department sources (TD341 Rev. 2/2026 and the FRT rate table in the TD importation guidelines), 5 August 2026. EV concession arrangements, the "One-for-One" eligibility criteria and the electric motor cycle / motor tricycle waiver re-verified against the [Transport Department FRT Concessions for Electric Vehicles](https://www.td.gov.hk/en/public_services/licences_and_permits/vehicle_first_registration/new_frt_concessions_for_electric_vehicles_2018/index.html) page, 27 August 2026.*
