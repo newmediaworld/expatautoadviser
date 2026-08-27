@@ -24,9 +24,15 @@ There are five COE categories. Two matter for UK expats buying a private car:
 
 A typical mid-2020s pattern saw Cat B priced higher than Cat A by roughly S$10k–S$25k, reflecting the larger-engine premium. **In 2026 that pattern has flipped on several rounds** — Cat A and Cat B prices have come closer, occasionally with Cat A above Cat B, reflecting how stretched the small-car quota is.
 
-April 2026 reference (LTA's 22 April 2nd bidding):
+Latest round (LTA's August 2026 2nd bidding):
+- **Cat A**: S$128,501
+- **Cat B**: S$131,001
+
+April 2026 reference (LTA's 22 April 2nd bidding), for contrast:
 - **Cat A**: S$123,010
 - **Cat B**: S$121,001
+
+April is the round in which Cat A actually closed *above* Cat B. By August the usual ordering had reasserted itself, with about S$2,500 between them — so the convergence described above is a 2026 tendency, not a permanent inversion.
 
 ### The auction mechanics
 
@@ -164,4 +170,4 @@ There's no universally cheapest month. Patterns: Lunar New Year (Jan-Feb) tends 
 
 ---
 
-*COE prices and category structure are accurate as of April 2026. LTA can adjust quota allocation, category definitions, and bidding mechanics at policy reviews — confirm current rules at onemotoring.lta.gov.sg before authorising any bid.*
+*COE premiums quoted above are the published LTA bidding results for the August 2026 2nd exercise and the 22 April 2026 2nd exercise, verified 27 August 2026 against LTA's COE Bidding Results dataset on data.gov.sg. LTA can adjust quota allocation, category definitions, and bidding mechanics at policy reviews — confirm current rules at onemotoring.lta.gov.sg before authorising any bid.*

@@ -12,12 +12,12 @@ Singapore taxes vehicle ownership harder than almost anywhere on earth. For an e
 
 The Certificate of Entitlement is a 10-year licence to own and use a car, sold at twice-monthly auction. It's mandatory. The COE itself often costs more than the car in many other countries.
 
-**April 2026 prices (LTA's 22 April 2nd bidding exercise):**
+**Latest round — August 2026, 2nd bidding exercise:**
 
-- **Category A** (cars up to 1,600cc and 130bhp): **S$123,010**
-- **Category B** (cars above 1,600cc or 130bhp): **S$121,001**
+- **Category A** (cars up to 1,600cc and 130bhp): **S$128,501**
+- **Category B** (cars above 1,600cc or 130bhp): **S$131,001**
 
-Notable: Cat A sat above Cat B in this round, which is unusual — typically larger-engine Cat B costs more. It reflects how stretched the small-car quota is in 2026.
+For comparison, the 22 April 2026 2nd bidding exercise closed at **Cat A S$123,010 / Cat B S$121,001** — Cat A above Cat B, which is unusual, and a sign of how stretched the small-car quota was in the spring. By August the conventional ordering had returned, with Cat B roughly S$2,500 above Cat A, but both categories were some S$5,000–S$10,000 dearer than in April. COE closes at a fresh price every fortnight; treat any single round as a snapshot, not a budget.
 
 ### Excise duty
 
