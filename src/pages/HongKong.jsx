@@ -12,7 +12,7 @@ const FRT_DATA = {
     { tier: 'Next HK$200,000', rate: '115%', example: 'Cumulative from $300k–$500k' },
     { tier: 'Remainder', rate: '132%', example: 'Everything above $500k' },
   ],
-  evNote: 'Full EV concession: First HK$97,500 exempt; 46% on next HK$97,500; standard rates above.',
+  evNote: 'The private-EV FRT concession ended on 31 March 2026 and was not extended — private electric cars first registered on or after 1 April 2026 pay the full standard bands above. Waivers continue for commercial EVs, electric motorcycles and electric motor tricycles until 31 March 2028.',
 };
 
 /* Sidebar section definitions — controls heading labels and ordering */
@@ -175,7 +175,7 @@ const HK_GUIDES = [
 
 const PATRICK_TIPS = [
   "FRT is the killer cost — on a HK$600,000 car, you'll pay well over HK$500,000 in FRT alone. Factor this in from day one.",
-  "The EV FRT concession is significant: the first HK$97,500 is exempt. On a Tesla Model 3, that's a real saving — but the breakeven vs a petrol car is still 3–4 years.",
+  "Don't budget for the EV FRT concession — it ended on 31 March 2026. It used to take up to HK$58,500 off a private EV (HK$172,500 under One-for-One), but a private EV first registered on or after 1 April 2026 pays full FRT. Run the EV-vs-petrol maths on the full tax figure, not the old concession.",
   "Tunnel tolls add up fast if you cross between HK Island and Kowloon daily. Budget HK$2,000–3,000/month if you do this regularly.",
   "Parking in Central or Wan Chai can hit HK$6,000–8,000/month. If your office is in the CBD, seriously reconsider whether you need the car on weekdays at all.",
 ];
