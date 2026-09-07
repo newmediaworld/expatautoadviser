@@ -7,8 +7,8 @@ export default function HKBuyingGuide() {
   return (
     <MarkdownArticlePage
       city="hk"
-      title="Buying a Car in Hong Kong as an Expat: Costs, Parking, and Whether It's Worth It"
-      description="The real cost of buying a car in Hong Kong: FRT, parking reality, illustrative budgets, chauffeur vs taxi trade-offs, EV concessions, and whether owning actually makes sense."
+      title="Buying a Car in Hong Kong 2026: The Real Cost, Start to Finish"
+      description="What a car in Hong Kong actually costs: first registration tax, the parking reality, worked budgets, chauffeur vs taxi, and whether owning is worth it at all."
       heroImage={HERO_IMG}
       heroPosition="center 35%"
       relatedLinks={[

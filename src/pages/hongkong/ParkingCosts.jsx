@@ -7,8 +7,8 @@ export default function HKParkingCosts() {
   return (
     <MarkdownArticlePage
       city="hk"
-      title="Hong Kong Parking Costs for Expats: Real 2026 Numbers"
-      description="What parking actually costs in different parts of Hong Kong (HK$1,500–HK$12,000/month), the three layers most expats only see one of, and how parking changes the buy-vs-lease maths."
+      title="Hong Kong Parking Costs 2026: HK$1,500–HK$12,000 a Month"
+      description="What a parking space costs by district — Central, Mid-Levels, Kowloon, New Territories — plus the two costs most budgets miss and what they do to buy-vs-lease."
       heroImage={HERO_IMG}
       relatedLinks={[
         { label: 'Hong Kong Buying Guide', to: '/hong-kong/buying-guide' },

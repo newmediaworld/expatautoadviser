@@ -7,8 +7,8 @@ export default function HKTunnelTolls() {
   return (
     <MarkdownArticlePage
       city="hk"
-      title="Hong Kong Tunnel Tolls Explained: What UK Expats Pay to Cross the Harbour (2026)"
-      description="Hong Kong's three cross-harbour tunnels under the Time-Varying Tolls system, plus Tai Lam, Tate's Cairn, Lion Rock and Aberdeen — what UK expats actually pay each month, with worked commute examples and HKeToll setup."
+      title="Hong Kong Tunnel Tolls 2026: The Cost of Crossing the Harbour"
+      description="Time-Varying Tolls on the three cross-harbour tunnels, plus Tai Lam, Tate's Cairn, Lion Rock and Aberdeen — monthly commute costs and how to set up HKeToll."
       heroImage={HERO_IMG}
       relatedLinks={[
         { label: 'Hong Kong Parking Costs', to: '/hong-kong/parking-costs' },
