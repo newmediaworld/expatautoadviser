@@ -37,7 +37,7 @@ Wise (formerly TransferWise) prices each line transparently. Three claims worth 
 
 Bank cost ranges assume 2–4% exchange-rate margin plus £15–£25 fixed fee plus typical receiving-bank charge. Wise costs are based on Wise's published 2026 fee schedule for GBP→SGD and GBP→HKD bank-funded transfers and have been cross-checked against Wise's transparent-pricing tool. Always confirm the live quote in the Wise app before initiating — fees adjust periodically.
 
-> *We're members of the Wise partner programme, so when our affiliate link goes live we'll earn a small commission if you sign up — at no extra cost to you. We use Wise ourselves for moving money around as expats. We have no affiliate arrangements with banks; when we mention them, it's because the comparison is editorially useful.*
+> *We have no commercial relationship with Wise and earn nothing if you sign up — the recommendation rests purely on the numbers above. We use Wise ourselves for moving money around as expats. We have no affiliate arrangements with banks either; when we mention them, it's because the comparison is editorially useful.*
 
 ## The Receiving End: Singapore vs Hong Kong
 

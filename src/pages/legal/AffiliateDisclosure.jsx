@@ -15,7 +15,7 @@ export default function AffiliateDisclosure() {
     <Layout city="sg">
       <div style={s.page}>
         <h1 style={s.h1}>Affiliate Disclosure</h1>
-        <p style={s.date}>Last updated: 4 April 2026</p>
+        <p style={s.date}>Last updated: 5 September 2026</p>
 
         <h2 style={s.h2}>How We Earn Revenue</h2>
         <p style={s.p}>
@@ -41,17 +41,13 @@ export default function AffiliateDisclosure() {
           We do not recommend a product or service solely because it pays a commission.
         </p>
 
-        <h2 style={s.h2}>Current or Potential Affiliate Partners</h2>
-        <p style={s.p}>We may work with affiliate programmes and partners including:</p>
+        <h2 style={s.h2}>Our Affiliate Partners</h2>
+        <p style={s.p}>These are the affiliate programmes we currently participate in, and the links on this site that carry them:</p>
         <ul style={s.ul}>
-          <li style={s.li}><strong>Car leasing companies</strong> — Singapore and Hong Kong lease providers</li>
-          <li style={s.li}><strong>Insurance providers</strong> — expat motor insurance</li>
-          <li style={s.li}><strong>Workshops and garages</strong> — recommended service centres</li>
-          <li style={s.li}><strong>Wise</strong> — international money transfers</li>
-          <li style={s.li}>Other automotive, finance, or expat-related services</li>
+          <li style={s.li}><strong>SingSaver</strong> (via Creatory) — Singapore personal loan and motor insurance comparison</li>
         </ul>
         <p style={s.p}>
-          This list may change from time to time as partnerships are added, removed, or updated. Not every affiliate relationship may be listed individually.
+          Companies named elsewhere on this site are not necessarily affiliate partners. We have no commercial relationship with Wise, with any bank, or with any car dealer, leasing company, workshop or garage mentioned in our guides — where we recommend one, it is on the merits. This list may change as partnerships are added, removed, or updated.
         </p>
 
         <h2 style={s.h2}>Contact Us</h2>
