@@ -2,7 +2,7 @@
 
 ---
 
-**Quick answer:** "Under S$100,000" is now structurally impossible for a new family car in Singapore — COE alone closed at S$126,000 for Cat A and S$129,890 for Cat B in the July 2026 second bidding exercise. Realistic family-car budget tiers for UK expats are **S$160-200k** (small SUVs and saloons like Honda HR-V, Toyota Corolla Cross, Honda Civic), **S$200-260k** (mid-size SUVs like Toyota RAV4, Mazda CX-5, Honda CR-V, Hyundai Tucson), and **S$260-340k** (premium SUVs and 7-seaters like BMW X3, Mercedes GLB, Volvo XC60, Toyota Alphard). Used cars 3+ years old can shave 30-50% off, with the trade-off of less remaining COE life.
+**Quick answer:** "Under S$100,000" is now structurally impossible for a new family car in Singapore — COE alone closed at S$133,009 for Cat A and S$135,001 for Cat B in the September 2026 first bidding exercise. Realistic family-car budget tiers for UK expats are **S$160-200k** (small SUVs and saloons like Honda HR-V, Toyota Corolla Cross, Honda Civic), **S$200-260k** (mid-size SUVs like Toyota RAV4, Mazda CX-5, Honda CR-V, Hyundai Tucson), and **S$260-340k** (premium SUVs and 7-seaters like BMW X3, Mercedes GLB, Volvo XC60, Toyota Alphard). Used cars 3+ years old can shave 30-50% off, with the trade-off of less remaining COE life.
 
 ---
 
@@ -158,7 +158,7 @@ The 2026 SG family-car market has a few traps worth flagging.
 
 ## A note on COE timing
 
-The all-in prices in this article are based on the 22 April 2026 COE round (Cat A: S$123,010; Cat B: S$121,001). COE prices change every two weeks at the LTA bidding, and they have risen since: the most recent round at the time of writing, August 2026's second exercise, closed at **Cat A S$128,501 and Cat B S$131,001**, so add roughly S$5,000–S$10,000 to every all-in figure below if you are budgeting against today's market. Category A has ranged in 2026 from a low of S$102,009 (January, first bidding) to a high of S$129,000 (July, first bidding). Premiums verified 27 August 2026 against LTA's COE Bidding Results dataset on data.gov.sg.
+The all-in prices in this article are based on the 22 April 2026 COE round (Cat A: S$123,010; Cat B: S$121,001). COE prices change every two weeks at the LTA bidding, and they have risen sharply since: the most recent round at the time of writing, **September 2026's first exercise, closed at Cat A S$133,009 and Cat B S$135,001** — roughly S$10,000 and S$14,000 above the April figures respectively. **Add S$10,000–S$14,000 to every all-in figure below if you are budgeting against today's market.** Category A has ranged in 2026 from a low of S$102,009 (January, first bidding) to a high of S$133,009 (September, first bidding). Premiums verified 9 September 2026 against LTA's published COE Open Bidding results at onemotoring.lta.gov.sg.
 
 If you're not in a rush, watching for a COE soft round can save S$10-15K on the all-in price of any car here. Most dealers will allow a "wait for next round" instruction on your bid, with refund if you change your mind. For the strategy mechanics — "Top of Market", "At Last Round", "Speculative Below" — see our [COE bidding strategy guide](/singapore/coe-bidding-strategy).
 

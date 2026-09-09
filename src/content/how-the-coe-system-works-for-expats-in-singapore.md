@@ -43,7 +43,7 @@ For most expats, Category A is the practical choice. The cars are reliable, prac
 
 This is where expats get a shock.
 
-Through 2026 Category A has traded between **S$102,009** (January, first bidding) and **S$129,000** (July, first bidding). Category B has run at a similar level — the two categories have converged, and Cat A has closed *above* Cat B in several rounds.
+Through 2026 Category A has traded between **S$102,009** (January, first bidding) and **S$133,009** (September, first bidding — the year's high, and the most recent round at the time of writing). Category B has run at a similar level, closing at **S$135,001** in that same September round — the two categories have converged, and Cat A has closed *above* Cat B in several rounds.
 
 These prices fluctuate significantly based on supply and quota allocations. In 2020, during COVID, COE prices dropped to S$30,000–S$40,000 for Category A. By 2023 they had surged above S$100,000. The market moves.
 
