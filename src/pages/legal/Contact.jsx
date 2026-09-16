@@ -29,6 +29,7 @@ export default function Contact() {
             <tr><td style={s.td}><strong>General enquiries</strong></td><td style={s.td}><a href="mailto:hello@expatautoadviser.com" style={s.link}>hello@expatautoadviser.com</a></td></tr>
             <tr><td style={s.td}><strong>Partnerships &amp; advertising</strong></td><td style={s.td}><a href="mailto:partnerships@expatautoadviser.com" style={s.link}>partnerships@expatautoadviser.com</a></td></tr>
             <tr><td style={s.td}><strong>Press &amp; media</strong></td><td style={s.td}><a href="mailto:partnerships@expatautoadviser.com" style={s.link}>partnerships@expatautoadviser.com</a></td></tr>
+            <tr><td style={s.td}><strong>Telephone</strong></td><td style={s.td}><a href="tel:+6588606165" style={s.link}>+65 8860 6165</a></td></tr>
           </tbody>
         </table>
 
@@ -38,7 +39,7 @@ export default function Contact() {
 
         <h2 style={s.h2}>About ExpatAutoAdviser</h2>
         <p style={s.p}>
-          ExpatAutoAdviser is operated by <strong>NewMediaWorld Pte. Ltd.</strong>, a company incorporated in Singapore. We provide independent car buying, leasing, and ownership guides for British expats living in Singapore and Hong Kong.
+          ExpatAutoAdviser is operated by <strong>NewMediaWorld Pte. Ltd.</strong> (Singapore UEN 202615263H), 7A Chancery Hill Lane, Singapore 309629. We provide independent car buying, leasing, and ownership guides for British expats living in Singapore and Hong Kong.
         </p>
 
         <div style={s.note}>
