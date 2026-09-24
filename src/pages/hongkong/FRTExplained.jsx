@@ -8,7 +8,7 @@ export default function HKFRTExplained() {
     <MarkdownArticlePage
       city="hk"
       title="Hong Kong First Registration Tax (FRT) Explained for Expats"
-      description="How Hong Kong's First Registration Tax is calculated for expats: progressive rate bands, worked examples, EV concessions, import rules, and planning ranges."
+      description="Hong Kong first registration tax rates 2026: the four bands, worked FRT totals for HK$300k, HK$500k and HK$1M cars, the ended private-EV concession and current licence fees."
       heroImage={HERO_IMG}
       relatedLinks={[
         { label: 'Buying Guide', to: '/hong-kong/buying-guide' },
