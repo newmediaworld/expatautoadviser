@@ -113,7 +113,7 @@ export default function SGLeasingGuide() {
             ["Insurance excess", "Some leases have a high excess (e.g. SGD $3,000). Know this number."],
           ].map(([heading, detail]) => (
             <div key={heading} style={{ marginBottom: 16 }}>
-              <strong style={{ fontSize: 14, color: "#991b1b" }}>⚠ï¸ {heading}</strong>
+              <strong style={{ fontSize: 14, color: "#991b1b" }}>⚠️ {heading}</strong>
               <p style={{ margin: "4px 0 0", fontSize: 14, color: "#374151", lineHeight: 1.6 }}>{detail}</p>
             </div>
           ))}

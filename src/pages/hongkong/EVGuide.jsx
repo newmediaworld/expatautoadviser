@@ -51,7 +51,7 @@ export default function HKEVGuide() {
         <h2 style={h2}>Is an EV right for you?</h2>
         <div style={{background:"white",border:"1px solid #e5e7eb",borderRadius:10,padding:24,margin:"16px 0 28px"}}>
           {[["✅ Good fit for EV","You have home charging or secure EV access in your building. You drive primarily in urban HK or NT. You plan to stay 2+ years. You can absorb the full FRT now that the private-EV concession has ended, or you are buying used."],
-            ["⚠ï¸ Consider carefully","You live in a high-rise without EV charging provision. You drive long distances frequently. You need a used car and the used EV market is thinner than petrol equivalents."],
+            ["⚠️ Consider carefully","You live in a high-rise without EV charging provision. You drive long distances frequently. You need a used car and the used EV market is thinner than petrol equivalents."],
           ].map(([label, detail]) => (
             <div key={label} style={{marginBottom:16}}><strong style={{fontSize:14,color:"#1e3a5f"}}>{label}</strong><p style={{margin:"4px 0 0",fontSize:14,color:"#374151",lineHeight:1.6}}>{detail}</p></div>
           ))}

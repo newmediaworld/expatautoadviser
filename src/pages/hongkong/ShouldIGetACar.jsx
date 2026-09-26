@@ -47,12 +47,12 @@ export default function HKShouldIGetACar() {
       <h2 style={h2}>When a car makes sense in Hong Kong</h2>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 12, margin: "16px 0 28px" }}>
         {[
-          { icon: "🏘ï¸", title: "New Territories / Sai Kung", desc: "Public transport is patchy in many NT areas. A car changes your access to beaches, hiking, and weekend life." },
+          { icon: "🏘️", title: "New Territories / Sai Kung", desc: "Public transport is patchy in many NT areas. A car changes your access to beaches, hiking, and weekend life." },
           { icon: "🏫", title: "School runs", desc: "Multiple children at different international schools on different schedules — a car becomes almost essential." },
           { icon: "🐕", title: "Pets or large families", desc: "Dogs can't take the MTR. Large families with kit need the boot space." },
           { icon: "🌙", title: "Late-night work", desc: "Taxis can be scarce late at night and surge-priced. A car removes that stress." },
-          { icon: "⛰ï¸", title: "The Peak / Mid-Levels", desc: "The escalator helps, but for families with young children, a car gives real freedom on the island." },
-          { icon: "🏖ï¸", title: "Weekend lifestyle", desc: "Sai Kung beaches, Clearwater Bay, Shek O — you need a car to unlock Hong Kong's outdoor lifestyle." },
+          { icon: "⛰️", title: "The Peak / Mid-Levels", desc: "The escalator helps, but for families with young children, a car gives real freedom on the island." },
+          { icon: "🏖️", title: "Weekend lifestyle", desc: "Sai Kung beaches, Clearwater Bay, Shek O — you need a car to unlock Hong Kong's outdoor lifestyle." },
         ].map(({ icon, title, desc }) => (
           <div key={title} style={{ background: "white", border: "1px solid #e5e7eb", borderRadius: 10, padding: "14px 16px" }}>
             <p style={{ margin: "0 0 6px", fontSize: 20 }}>{icon}</p>
