@@ -16,7 +16,7 @@ const CITY_LABELS = {
   hk: 'Hong Kong',
 };
 
-export default function MarkdownArticlePage({ city, title, description, heroImage, heroPosition, relatedLinks, markdown }) {
+export default function MarkdownArticlePage({ city, title, description, heroImage, heroPosition, relatedLinks, markdown, children }) {
   const articleRef = useRef(null);
 
   // Click delegator: catch clicks on affiliate redirector links inside the
@@ -56,6 +56,8 @@ export default function MarkdownArticlePage({ city, title, description, heroImag
           <h1 style={{ fontSize: 'clamp(1.6rem, 3.5vw, 2.4rem)', lineHeight: 1.2, fontWeight: 700, color: '#1a1a2e', marginTop: 0, marginBottom: 16 }}>{title}</h1>
         )}
         <ArticleRenderer markdown={markdown} />
+        {/* Optional page-specific blocks (e.g. an inline EmailCapture) rendered after the article body. */}
+        {children}
       </div>
     </Layout>
   );

@@ -421,6 +421,11 @@ const META = {
       },
     ],
   },
+  '/hong-kong/bank-account-guide': {
+    title: `Open a Bank Account in Hong Kong: New-Arrival Expat Guide`,
+    desc: `How to open a bank account in Hong Kong as an expat: which banks accept a passport before your HKID, current below-balance fees and remote opening, checked against each bank's own pages in October 2026.`,
+    type: `article`,
+  },
   '/hong-kong/selling-guide': {
     title: `Selling Your Car in Hong Kong: 6-Week Exit Countdown`,
     desc: `Departing expats: maximise HK$ recovery selling a car in Hong Kong. 6-week plan, dealer vs private vs auction, TD forms, export route, insurance gap.`,

@@ -47,6 +47,7 @@ import SGBestFamilyCars from './pages/singapore/BestFamilyCars';
 import SGTrueCostOwnership from './pages/singapore/TrueCostOwnership';
 import SGMotorInsurance2026 from './pages/singapore/MotorInsurance2026';
 import HKTunnelTolls from './pages/hongkong/TunnelTolls';
+import HKBankAccountGuide from './pages/hongkong/BankAccountGuide';
 import Privacy from './pages/legal/Privacy';
 import Terms from './pages/legal/Terms';
 import Cookies from './pages/legal/Cookies';
@@ -181,6 +182,7 @@ export function AppRoutes() {
       <Route path="/hong-kong/new-arrival" element={<HKNewArrival />} />
       <Route path="/hong-kong/selling-guide" element={<HKSellingGuide />} />
       <Route path="/hong-kong/parking-costs" element={<HKParkingCosts />} />
+      <Route path="/hong-kong/bank-account-guide" element={<HKBankAccountGuide />} />
 
       {/* Legal pages */}
       <Route path="/privacy" element={<Privacy />} />

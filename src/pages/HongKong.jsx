@@ -63,6 +63,16 @@ const HK_ARTICLE_SECTIONS = [
     ],
   },
   {
+    heading: 'Money & Admin',
+    items: [
+      {
+        label: 'Opening a Bank Account in Hong Kong',
+        to: '/hong-kong/bank-account-guide',
+        desc: 'Which banks open with a passport before your HKID, current below-balance fees, and opening an account before you arrive.',
+      },
+    ],
+  },
+  {
     heading: 'Insurance & Licensing',
     items: [
       {

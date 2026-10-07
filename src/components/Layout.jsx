@@ -49,6 +49,7 @@ const HK_ARTICLES = [
   { label: 'Car Insurance for HK Expats', to: '/hong-kong/insurance-guide' },
   { label: 'Converting Your Driving Licence', to: '/hong-kong/licence-conversion' },
   { label: 'Selling Your Car When Leaving HK', to: '/hong-kong/selling-guide' },
+  { label: 'Opening a Bank Account in HK', to: '/hong-kong/bank-account-guide' },
 ];
 
 const SIDEBAR_BG = '#0d1117';
