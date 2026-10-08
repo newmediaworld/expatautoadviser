@@ -7,8 +7,8 @@ export default function SGBestFamilyCars() {
   return (
     <MarkdownArticlePage
       city="sg"
-      title="Best Family Cars in Singapore for UK Expats: 2026 Realistic Buyer's Guide"
-      description="Realistic 2026 family-car options for UK expats in Singapore — three budget tiers from S$160K to S$340K, top picks per band, used-car alternatives, and the trade-offs that matter for expat families."
+      title="Family Car Singapore 2026: Cat A or Cat B, 10-Year Costs"
+      description="A family car Singapore decision guide for UK expats: Cat A or Cat B, five seats or seven, new or three years old, with a modelled ten-year cost table per shortlist car."
       heroImage={HERO_IMG}
       relatedLinks={[
         { label: 'COE Bidding Strategy', to: '/singapore/coe-bidding-strategy' },

@@ -508,17 +508,17 @@ const META = {
     ],
   },
   '/singapore/best-family-cars': {
-    title: `Best Family Cars in Singapore 2026: All-In Prices S$160-340k`,
-    desc: `Best family cars in Singapore for 2026, with all-in prices from S$160k to S$340k: HR-V, Corolla Cross, RAV4, CR-V, XC60 and the used-car alternative.`,
+    title: `Family Car Singapore 2026: Cat A or Cat B, 10-Year Costs`,
+    desc: `A family car Singapore decision guide for UK expats: Cat A or Cat B, five seats or seven, new or three years old, with a modelled ten-year cost table per shortlist car.`,
     type: `article`,
     faq: [
       {
         q: `What's a realistic budget for a family car in Singapore in 2026?`,
-        a: `New family cars start at ~S$160K all-in for a small SUV or saloon (Honda HR-V, Toyota Corolla Cross), rise to S$200-260K for mid-size SUVs (Toyota RAV4, Honda CR-V, Mazda CX-5), and S$260-340K for premium or 7-seater (Volvo XC60, BMW X3, Toyota Alphard). The "under S$100K new car" search result you may have seen is from pre-COE-spike content and isn't achievable in 2026 — COE alone runs ~S$120-125K.`,
+        a: `New family cars start at ~S$160K all-in for a small SUV or saloon (Honda HR-V, Toyota Corolla Cross), rise to S$200-260K for mid-size SUVs (Toyota RAV4, Honda CR-V, Mazda CX-5), and S$260-340K for premium or 7-seater (Volvo XC60, BMW X3, Toyota Alphard). The "under S$100K new car" search result you may have seen is from pre-COE-spike content and isn't achievable in 2026 — COE alone closed at S$130,001 (Cat A) and S$130,100 (Cat B) in the 7 October 2026 round.`,
       },
       {
         q: `Should UK expat families buy new or used in Singapore?`,
-        a: `For 3-year postings used is almost always the right call. New-car depreciation in years 1-3 is the steepest part of the curve; you won't extract that value before leaving. A 3-year-old Toyota RAV4 or Honda CR-V trades at S$130-148K with 7 years of COE remaining — meaningfully better cost-per-year-of-ownership than buying new and selling at year 3.`,
+        a: `For 3-year postings used is almost always the right call. New-car depreciation in years 1-3 is the steepest part of the curve; you won't extract that value before leaving. A 3-year-old Toyota RAV4 or Honda CR-V is modelled at about S$155,000 with 7 years of COE remaining (an illustrative assumption, not a quote) — meaningfully better cost-per-year-of-ownership than buying new and selling at year 3.`,
       },
       {
         q: `Which family car holds value best in Singapore?`,
