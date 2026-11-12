@@ -114,20 +114,19 @@ Singapore tightened its EV incentives effective January 2026. The two main schem
 
 ### EV Early Adoption Incentive (EEAI)
 
-- **Pre-2026:** SGD $15,000 ARF rebate cap
-- **Post-Jan 2026:** SGD $7,500 ARF rebate cap
+- **Registered 1 Jan 2024 – 31 Dec 2025:** up to 45% off ARF, capped at S$15,000
+- **Registered 1 Jan – 31 Dec 2026:** up to 45% off ARF, capped at S$7,500
+- **From 1 Jan 2027:** the EEAI ceases; only VES rebates offset the ARF
 
-The halving was announced in 2025 as the cliff date approached. New EV registrations after 1 January 2026 get the lower S$7,500 figure. Existing registrations from 2024-2025 retain the higher cap.
-
-This shift moved a typical mid-range EV from being roughly cost-parity with petrol to being SGD $7,500 more expensive at registration. Some expat buyers brought forward 2026 purchases to register before 31 December 2025 specifically to lock in the higher rebate — that window is now closed.
+The EEAI applies by registration date. If you are buying an EV now, the S$7,500 cap is available only if the car is registered by 31 December 2026.
 
 ### Vehicle Emissions Scheme (VES) Bands
 
-The VES rebate sits **on top of EEAI** and is awarded on a per-vehicle basis based on emissions performance. From 1 January 2026 the old A1/A2/B/C1/C2 structure was replaced by A/B/C1/C2/C3, and only fully electric cars now earn a rebate — hybrids no longer do. Band A EVs (Tesla, BYD, Hyundai EVs) get the full SGD $22,500 rebate at registration. Band B is neutral; C1, C2 and C3 pay surcharges of S$7,500, S$22,500 and S$35,000 respectively in 2026.
+The VES rebate sits **on top of EEAI** and is awarded on a per-vehicle basis based on emissions performance. From 1 January 2026 the old A1/A2/B/C1/C2 structure was replaced by A/B/C1/C2/C3, and only fully electric cars now earn a rebate — hybrids no longer do (LTA and NEA, 8 September 2025). Band A (CO₂ ≤ 90 g/km, with electricity consumption converted to CO₂ for EVs) earns a S$22,500 rebate; Band B is neutral; C1, C2 and C3 pay surcharges of S$7,500, S$22,500 and S$35,000. For 2027 registrations the Band A rebate falls to S$20,000 and the surcharges rise to S$15,000, S$30,000 and S$45,000.
 
-For most expat-target EVs (Tesla Model 3/Y, BYD Atto 3/Seal, Hyundai Ioniq 5/6, Kia EV6, BMW iX1/iX3), A1 banding is the norm. Combined EEAI + VES rebate = up to SGD $30,000 off ARF for a new EV.
+Check the band for the specific model before you buy. For a Band A EV registered in 2026, the combined EEAI + VES rebate is up to S$30,000 off ARF; from 2027, with no EEAI, it is the VES rebate of S$20,000 alone.
 
-Annual road tax does **not** benefit EVs, contrary to a widespread assumption. It is based on motor kW rating rather than cc displacement, and every fully electric car also pays a S$700/year Additional Flat Component standing in for the fuel excise duty it never pays. A 100 kW EV lands around S$1,550/year and a 150 kW one around S$1,795 — above a 1.6L petrol and roughly level with a 2.0L. A 324 kW Tesla Model 3 Long Range pays about S$4,555/year.
+Annual road tax does **not** benefit EVs, contrary to a widespread assumption. It is based on motor kW rating rather than cc displacement, and every fully electric car also pays a S$700/year Additional Flat Component standing in for the fuel excise duty it never pays. A 100 kW EV lands around S$1,500/year and a 150 kW one around S$1,795 — above a 2.0L petrol (about S$1,210) and, at 150 kW, roughly level with a 2.5L. A 324 kW Tesla Model 3 Long Range pays about S$4,555/year.
 
 ## Which EVs UK Expats Actually Buy
 
@@ -211,7 +210,7 @@ In Singapore conditions (warm ambient, slight battery heat soak): roughly 25-30 
 
 ### Is the EEAI rebate still worth claiming in 2026?
 
-Yes — though it's halved from S$15,000 to S$7,500 effective Jan 2026. S$7,500 off ARF is still meaningful (roughly 4-5% of a typical EV's total cost). It's automatically applied when the dealer registers the vehicle with LTA; you don't need to claim it separately.
+It is available only for cars registered by 31 December 2026, at up to 45% off ARF capped at S$7,500 (down from S$15,000 in 2024–2025). The EEAI ceases after 31 December 2026; from 1 January 2027 only VES rebates offset the ARF. Ask the dealer to confirm the registration date and whether the rebate is reflected in the quote.
 
 ### Can I drive my EV to Malaysia?
 

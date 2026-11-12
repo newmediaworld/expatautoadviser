@@ -8,7 +8,7 @@ export default function SGCarLoans() {
     <MarkdownArticlePage
       city="sg"
       title="Car Loans for Expats in Singapore: MAS LTV Rules and What You Need"
-      description="How car loans work for expats in Singapore: MAS LTV caps (70%/60%), typical lender practice, TDSR considerations, EP requirements, and indicative 2026 rate ranges."
+      description="How car loans work for expats in Singapore: MAS LTV caps (70%/60%, 7 years), what the purchase price includes, lender requirements, flat rate vs EIR, and early settlement."
       heroImage={HERO_IMG}
       relatedLinks={[
         { label: 'Buying Guide', to: '/singapore/buying-guide' },

@@ -44,15 +44,15 @@ For typical EVs UK expats actually buy (road tax plus AFC):
 - 200-230 kW: roughly S$2,090-2,260/year
 - 324 kW (Tesla Model 3 Long Range AWD): roughly S$4,555/year — above 230 kW the formula steps up sharply to [S$1,525 + S$10 × (kW − 230)] × 0.782 per six months
 
-EVs in Singapore also benefit from the EV Early Adoption Incentive (EEAI), which delivers up to 45% off the Additional Registration Fee (ARF) at first registration. The cap is now **S$7,500** for cars registered on or after 1 January 2026 — halved from the previous S$15,000 ceiling under the tier-shift announced in 2025. This is a one-off saving rather than a recurring rebate, but the smaller cap still moves the ownership maths in favour of EVs over comparable petrol cars (and the gap closes further once you factor in lower road tax and VES rebates).
+EVs in Singapore also benefit from the EV Early Adoption Incentive (EEAI), which delivers up to 45% off the Additional Registration Fee (ARF) at first registration. The cap is **S$7,500** for cars registered from 1 January to 31 December 2026, down from S$15,000 for 2024–2025. **The EEAI ends on 31 December 2026.** From 1 January 2027 only VES rebates offset the ARF, so an EV registered in 2027 does not receive it. It is a one-off saving at registration, not a recurring rebate.
 
 EVs also avoid Special Tax surcharges and typically benefit from VES banding rebates (see next section). But note the road-tax picture is not the saving many expect: once the S$700 AFC is added, a modest EV pays roughly what a 2.0L petrol pays, and a high-powered one pays substantially more. The EV case in Singapore rests on the registration-stage rebates and the fuel-versus-electricity gap, not on road tax.
 
 ## The Vehicle Emissions Scheme (VES)
 
-Sitting on top of road tax, the Vehicular Emissions Scheme bands every car at first registration based on emissions of CO₂, HC, CO, NOx and particulate matter — the worst-performing of the five decides the band. **The scheme was restructured on 1 January 2026.** The old A1/A2/B/C1/C2 bands were replaced by A/B/C1/C2/C3 and, crucially, only fully electric cars now earn a rebate. Hybrids, which used to, no longer do. For cars registered during 2026 the amounts are: Band A −S$22,500, Band B nil, Band C1 +S$7,500, Band C2 +S$22,500, Band C3 +S$35,000. Every one of those surcharges rises again on 1 January 2027, to S$15,000, S$30,000 and S$45,000 respectively.
+Sitting on top of road tax, the Vehicular Emissions Scheme bands every car at first registration based on its emissions of CO₂, HC, CO, NOx and particulate matter — the worst-performing of the five decides the band — and applies a rebate or surcharge to the ARF. From 1 January 2026 the scheme uses bands A/B/C1/C2/C3, and **only fully electric cars receive a rebate — hybrids no longer do** (LTA and NEA, 8 September 2025). For cars registered during 2026 the amounts are: Band A (CO₂ ≤ 90 g/km) −S$22,500, Band B nil, Band C1 +S$7,500, Band C2 +S$22,500, Band C3 +S$35,000. For cars registered during 2027 the Band A rebate falls to S$20,000 and the surcharges rise to S$15,000, S$30,000 and S$45,000 respectively. The ARF cannot fall below S$5,000 after rebates, except for fully electric cars, whose minimum ARF is S$0 for registrations up to 31 December 2027.
 
-VES is a one-off charge or rebate at registration, not annual — so it doesn't strictly belong in a recurring-fees article. But it materially affects which cars are economically sensible to buy in the first place. The cars that earn VES rebates (most EVs, many hybrids, some efficient petrol turbo small engines) are the ones whose total cost of ownership pencils out best for a 3-5 year expat timeline.
+VES is a one-off charge or rebate at registration, not annual — so it doesn't strictly belong in a recurring-fees article. But it materially affects which cars are economically sensible to buy in the first place. Only fully electric cars in Band A earn a rebate, so check a specific model's band before assuming it qualifies.
 
 A C2 or C3 banded vehicle (most large-engine petrol SUVs) carries a S$22,500–S$35,000 ARF surcharge in 2026 that you absorb at purchase and never recover — rising to S$30,000–S$45,000 in 2027. Combined with the higher annual road tax, it's a structural reason these cars have minor expat market share in Singapore despite being mainstream choices in Europe. You can see what a specific band does to the total in our [on-road price calculator](/singapore/car-on-road-price-calculator).
 
@@ -64,7 +64,7 @@ Mandatory vehicle inspection is the second recurring annual layer. The schedule:
 - **Year 3 onwards (until year 10).** Inspection every 2 years.
 - **After year 10.** Inspection annually.
 
-Cost per inspection at LTA-authorised testing centres (STA, JIC, Vicom): approximately S$66 + GST = ~S$72 per inspection. For a typical mid-life expat car (years 3-10), this is S$36-40/year averaged. Material but minor.
+Inspections are carried out at LTA-authorised inspection centres, which publish their own fees. On a biennial cycle the fee is a minor line item.
 
 Diesel cars require an additional smoke test. Older cars (10+ years) get more thorough emissions and brake testing.
 
@@ -78,7 +78,7 @@ The single biggest recurring decision in Singapore car ownership is the year-10 
 
 **Option B — Renew the COE for another 5 or 10 years** by paying the Prevailing Quota Premium (PQP, calculated as a 3-month moving average of recent COE prices). This adds another 5 or 10 years of road life. PARF rebate is forfeited permanently if you take this option (you can never claim it once the COE is renewed). Road tax also carries an age surcharge once the car passes ten years: 10% for a car more than 10 years old, 20% past 11, 30% past 12, 40% past 13 and 50% past 14 — where it stops. It does not keep climbing to year 20.
 
-For most UK expats, year 10 is well past their typical departure date, so this decision falls to the next owner. But if you're considering a longer Singapore stay — 8-10 years plus — modelling the year-10 decision in advance matters. The 10% annual road-tax surcharge on renewed COEs is the recurring fee that bites past year 10.
+For most UK expats, year 10 is well past their typical departure date, so this decision falls to the next owner. But if you're considering a longer Singapore stay — 8-10 years plus — modelling the year-10 decision in advance matters. The age-based road-tax surcharge — 10% of road tax once the car is more than 10 years old, rising in steps to 50% once it is more than 14 — is the recurring fee that bites past year 10.
 
 ## Annual Recurring Total: A Worked Example
 
@@ -88,9 +88,8 @@ For a 1.6L petrol saloon (Toyota Corolla, Mazda 3, Honda Civic) bought new with 
 |---|---|
 | Road tax | ~S$750 |
 | Insurance (year 3, no claims) | ~S$1,400 |
-| Inspection (year 3+, biennial average) | ~S$36 |
 | LTA fees (sundry) | ~S$50 |
-| **Annual recurring total (years 3-10)** | **~S$2,236** |
+| **Annual recurring total (years 3-10), excluding inspection** | **~S$2,200** |
 
 For a 2.5L petrol SUV with the same ownership profile, annual recurring rises to approximately S$3,200-3,600. For an old pre-Euro IV 2.0L diesel SUV (the worst-case structure), expect S$8,000+ in recurring annual costs even before fuel. For a Tesla Model 3 Long Range EV, recurring is closer to S$6,000-6,500/year, because its 324 kW motor puts it in the top road-tax band at roughly S$4,555/year including the AFC — a reminder that EV road tax in Singapore is not automatically cheaper. The EV savings show up in fuel and at registration, not here.
 
@@ -112,7 +111,7 @@ Three practical implications for UK expats considering car ownership:
 
 **Diesel is no longer an option on a new car.** New registrations of diesel cars have been barred since 1 January 2025, and on the used market Special Tax plus a poor VES band make diesel structurally uneconomic for most expat use cases anyway. If you're moving from a diesel UK car, expect to switch to petrol, hybrid or EV.
 
-**The recurring-cost gap between EV and equivalent petrol is smaller than headlines suggest.** EV running costs (electricity vs petrol) are genuinely cheaper, but there is no road-tax saving at all once the S$700 Additional Flat Component is counted — and on a high-powered EV the road tax is materially worse than petrol. The EV economic case is the EEAI rebate at registration plus the VES rebate, both one-off, not the recurring layer.
+**The recurring-cost gap between EV and equivalent petrol is smaller than headlines suggest.** EV running costs (electricity vs petrol) are genuinely cheaper, but there is no road-tax saving at all once the S$700 Additional Flat Component is counted — and on a high-powered EV the road tax is materially worse than petrol. The EV economic case rests on the one-off registration rebates — the VES Band A rebate, plus the EEAI for cars registered by 31 December 2026 — not the recurring layer.
 
 **Year-10 decision aside, recurring fees are very predictable.** Unlike the COE-driven depreciation lottery, road tax, inspection and insurance are stable line items you can model with confidence at the buy decision. Build them in.
 
@@ -120,4 +119,4 @@ The recurring layer doesn't make or break Singapore car ownership — but ignori
 
 ---
 
-*Patrick is the editor of ExpatAutoAdviser. He has helped over 200 UK expat families work through buying, leasing, insuring and selling cars in Singapore and Hong Kong since 2019. Tax figures in this article are illustrative for 2026; always verify against the LTA OneMotoring road tax calculator for your specific vehicle.*
+*Patrick is the editor of ExpatAutoAdviser. He has helped over 200 UK expat families work through buying, leasing, insuring and selling cars in Singapore and Hong Kong since 2019. Tax figures in this article are illustrative for 2026; always verify against the LTA OneMotoring road tax calculator for your specific vehicle. Last updated: 12 November 2026 — road tax, VES, EEAI and inspection-frequency figures checked against LTA OneMotoring.*
