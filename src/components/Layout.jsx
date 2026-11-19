@@ -44,7 +44,7 @@ const HK_LINKS = [
 ];
 
 const HK_ARTICLES = [
-  { label: 'Buying a Car in HK: The Parking Reality', to: '/hong-kong/buying-guide' },
+  { label: 'Cost of Owning a Car in Hong Kong, Per Year', to: '/hong-kong/buying-guide' },
   { label: 'First Registration Tax Explained', to: '/hong-kong/frt-tax-explained' },
   { label: 'Car Insurance for HK Expats', to: '/hong-kong/insurance-guide' },
   { label: 'Converting Your Driving Licence', to: '/hong-kong/licence-conversion' },

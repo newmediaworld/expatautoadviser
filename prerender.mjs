@@ -202,17 +202,25 @@ const META = {
     ],
   },
   '/hong-kong/buying-guide': {
-    title: `Buying a Car in Hong Kong 2026: Why HK$200k Becomes HK$312k`,
-    desc: `Buying a car in Hong Kong in 2026 as a UK expat: how first registration tax turns a HK$200k car into HK$312k, plus the real monthly cost of running it.`,
+    title: `Cost of Owning a Car in Hong Kong 2026: Per-Year Table`,
+    desc: `The cost of owning a car in Hong Kong per year, split into cash cost and true cost, with and without parking. Annual table and three worked scenarios.`,
     type: `article`,
     faq: [
       {
-        q: `What is First Registration Tax in Hong Kong?`,
-        a: `First Registration Tax (FRT) is a one-off tax levied when a vehicle is first registered in Hong Kong. For private cars it is charged on the taxable value in four marginal bands — 46% on the first HK$150,000, 86% on the next HK$150,000, 115% on the next HK$200,000 and 132% above HK$500,000 — which makes new cars extremely expensive.`,
+        q: `What is the cost of owning a car in Hong Kong per year?`,
+        a: `In the three worked scenarios on this page, between HK$56,912 and HK$151,472 a year in cash, and between HK$116,672 and HK$230,790 a year including depreciation and amortised First Registration Tax. Parking explains most of the difference in the cash figures. Insurance, servicing, private parking rents and resale values in the scenarios are planning assumptions.`,
       },
       {
-        q: `Can foreigners buy a car in Hong Kong?`,
-        a: `Yes. Foreigners with a valid Hong Kong identity document can purchase a car. To drive it you will need a Hong Kong driving licence — the 12-month overseas-licence concession in regulation 37 of Cap. 374B applies to visitors, meaning people who arrive other than to take up residence for a period exceeding 12 months, so it does not cover an expat relocating on a multi-year contract.`,
+        q: `When does a car need an annual examination in Hong Kong?`,
+        a: `A private car aged six years or more is examined every year before licence renewal. The fee at a designated car testing centre is HK$585.`,
+      },
+      {
+        q: `What is the cheapest way to run a car in Hong Kong?`,
+        a: `Have the parking space included in your housing, choose an engine of 1,500cc or less for the lowest petrol licence band, and buy a car that has already taken its early depreciation.`,
+      },
+      {
+        q: `Is any of the First Registration Tax refunded when I sell?`,
+        a: `The Transport Department's registration guidelines describe no refund, which is why this page treats the tax as a cost spread over the years you own the car. Confirm with the Transport Department if your circumstances are unusual.`,
       },
     ],
   },

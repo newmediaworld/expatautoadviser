@@ -31,9 +31,9 @@ const HK_ARTICLE_SECTIONS = [
     heading: 'Buying & Selling',
     items: [
       {
-        label: 'Buying a Car in HK: The Parking Reality',
+        label: 'Cost of Owning a Car in Hong Kong, Per Year',
         to: '/hong-kong/buying-guide',
-        desc: 'How first registration tax turns a HK$200k car into HK$312k, plus the real monthly cost of running it.',
+        desc: 'The yearly cost split into cash cost and true cost, with and without parking: an annual table and three worked scenarios.',
       },
       {
         label: 'Selling Your Car When Leaving Hong Kong',

@@ -7,8 +7,8 @@ export default function HKBuyingGuide() {
   return (
     <MarkdownArticlePage
       city="hk"
-      title="Buying a Car in Hong Kong 2026: The Real Cost, Start to Finish"
-      description="What a car in Hong Kong actually costs: first registration tax, the parking reality, worked budgets, chauffeur vs taxi, and whether owning is worth it at all."
+      title="Cost of Owning a Car in Hong Kong: What It Actually Costs You Per Year"
+      description="The cost of owning a car in Hong Kong per year, split into cash cost and true cost, with and without parking. Annual table and three worked scenarios."
       heroImage={HERO_IMG}
       heroPosition="center 35%"
       relatedLinks={[
