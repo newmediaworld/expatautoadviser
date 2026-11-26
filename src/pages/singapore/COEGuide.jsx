@@ -17,6 +17,7 @@ export default function SGCOEGuide() {
         { label: 'Cost of Driving (ERP)', to: '/singapore/cost-of-driving' },
         { label: 'Car Loans (MAS LTV)', to: '/singapore/car-loans' },
         { label: 'COE Bidding Strategy', to: '/singapore/coe-bidding-strategy' },
+        { label: 'Renew COE or Buy New?', to: '/singapore/coe-renewal-vs-new-coe' },
       ]}
       markdown={markdown}
     />

@@ -25,7 +25,7 @@ The COE system was introduced in 1990. It works like this:
 - The lowest successful bid in each auction sets the COE price for that round
 - Win a COE, and you have the right to register a vehicle for 10 years
 
-At the end of 10 years, you either scrap the vehicle, export it, or pay to renew the COE for another 5 or 10 years (at the Prevailing Quota Premium — which is also set by market price).
+At the end of 10 years, you either scrap the vehicle, export it, or pay to renew the COE for another 5 or 10 years (at the Prevailing Quota Premium — which is also set by market price). Our [renew COE or buy a new car](/singapore/coe-renewal-vs-new-coe) guide runs that decision on current figures.
 
 ## COE Categories Explained
 

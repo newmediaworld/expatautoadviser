@@ -39,6 +39,7 @@ import SGFundingCarPurchase from './pages/singapore/FundingCarPurchase';
 import SGParallelImport from './pages/singapore/ParallelImport';
 import SGWiseVsBank from './pages/singapore/WiseVsBank';
 import SGCOEBiddingStrategy from './pages/singapore/COEBiddingStrategy';
+import SGCOERenewalVsNewCOE from './pages/singapore/COERenewalVsNewCOE';
 import HKParkingCosts from './pages/hongkong/ParkingCosts';
 import SGSellingGuide from './pages/singapore/SellingGuide';
 import SGInsuranceVsHongKong from './pages/singapore/InsuranceVsHongKong';
@@ -158,6 +159,7 @@ export function AppRoutes() {
       <Route path="/singapore/parallel-import-cars" element={<SGParallelImport />} />
       <Route path="/singapore/wise-vs-bank-transfer-car-deposits" element={<SGWiseVsBank />} />
       <Route path="/singapore/coe-bidding-strategy" element={<SGCOEBiddingStrategy />} />
+      <Route path="/singapore/coe-renewal-vs-new-coe" element={<SGCOERenewalVsNewCOE />} />
       <Route path="/singapore/selling-guide" element={<SGSellingGuide />} />
       <Route path="/singapore/car-insurance-vs-hong-kong" element={<SGInsuranceVsHongKong />} />
       <Route path="/singapore/road-tax-vehicle-fees" element={<SGRoadTaxAndFees />} />

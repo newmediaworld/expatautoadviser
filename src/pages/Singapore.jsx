@@ -61,6 +61,11 @@ const SG_ARTICLE_SECTIONS = [
         desc: 'How bidding works, current COE prices, categories, renewal rules and cost-management strategies.',
       },
       {
+        label: 'Renew COE or Buy a New Car?',
+        to: '/singapore/coe-renewal-vs-new-coe',
+        desc: 'PQP against spot premiums, the PARF you give up and the new 5% rebate, with a worked example by months left.',
+      },
+      {
         label: 'ERP 2.0: The Real Cost of Driving',
         to: '/singapore/cost-of-driving',
         desc: 'OBU rollout, distance-based charging intent, typical gantry rates, and what daily driving really costs an expat.',

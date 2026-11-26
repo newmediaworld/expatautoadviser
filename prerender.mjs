@@ -458,6 +458,25 @@ const META = {
       },
     ],
   },
+  '/singapore/coe-renewal-vs-new-coe': {
+    title: `Renew COE or Buy a New Car? Singapore Numbers, Nov 2026`,
+    desc: `Renew COE or buy a new car in Singapore? Compare the PQP with spot premiums, the PARF you give up and the new 5% rebate, by months left.`,
+    type: `article`,
+    faq: [
+      {
+        q: `Is it cheaper to renew COE or buy a new car?`,
+        a: `It depends on the month and the car. After the 18 November 2026 exercise the December PQP was above spot in Categories A to D, yet the worked example still favoured renewal on fees, because little of a new car's ARF now comes back. Run the steps with your own figures.`,
+      },
+      {
+        q: `Can a 5-year renewed COE be renewed again?`,
+        a: `No, for Categories A, B and D. LTA states that a 5-year renewal can be done only once and the vehicle must be deregistered when it ends.`,
+      },
+      {
+        q: `What do I get back if I renew and leave early?`,
+        a: `A COE rebate for the unused months, based on the amount paid to renew. Rebates are valid for 12 months from the deregistration date, and LTA requires the vehicle to be scrapped or exported through its approved channels.`,
+      },
+    ],
+  },
   '/singapore/selling-guide': {
     title: `Selling Your Car Leaving Singapore 2026: Claim PARF + COE`,
     desc: `Departing UK expats Singapore 2026 — claim your PARF and COE rebates, dealer vs instant-offer vs private sale, and the deadline traps that cost four-figure refunds.`,
