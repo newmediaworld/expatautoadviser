@@ -78,9 +78,9 @@ You arrive with no Hong Kong credit record, so your UK card history does not car
 2. **A credit card from the bank that receives your salary.** A payroll account and an employment-visa salary give that bank direct visibility of your income.
 3. **A secured or deposit-backed card** if an unsecured application is declined.
 
-Income thresholds and policies for new arrivals differ by issuer, so comparing before applying is worthwhile. MoneyHero, a Hong Kong comparison platform, carries a [Standard Chartered credit card offer listing](https://apply.creatory.moneyhero.com.hk/click?o=1173&a=3247&sub_id1=eaa-hk-expat-bank-account) and a [Citi credit card offer listing](https://apply.creatory.moneyhero.com.hk/click?o=1012&a=3247&sub_id1=eaa-hk-expat-bank-account). Both are built for the local market, so some pages may open in Chinese.
+Income thresholds and policies for new arrivals differ by issuer, so comparing before applying is worthwhile. MoneyHero, a Hong Kong comparison platform, carries a [Citi credit card offer listing](https://apply.creatory.moneyhero.com.hk/click?o=1012&a=3247&sub_id1=eaa-hk-expat-bank-account). It is built for the local market, so some pages may open in Chinese.
 
-_**Affiliate disclosure:** The two MoneyHero links in the paragraph above are affiliate links. If you apply through one, ExpatAutoAdviser may earn a commission at no cost to you. It does not change the bank information on this page, which comes from the banks' own published pages. This is general information, not financial advice._
+_**Affiliate disclosure:** The MoneyHero link in the paragraph above is an affiliate link. If you apply through it, ExpatAutoAdviser may earn a commission at no cost to you. It does not change the bank information on this page, which comes from the banks' own published pages. This is general information, not financial advice._
 
 One sizing note from the rest of EAA's Hong Kong coverage: if a car is part of the move, the [First Registration Tax](/hong-kong/frt-tax-explained) on even a mid-range vehicle can run into six figures of Hong Kong dollars, and that payment goes through a local account. Run your number on the [FRT calculator](/hong-kong/first-registration-tax-calculator) before deciding how much to move into the new account. The [new-arrival guide](/hong-kong/new-arrival) covers the rest of the first-month paperwork.
 
