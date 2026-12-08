@@ -1,5 +1,7 @@
 # Family Car Singapore: The Cat A or Cat B Decision Comes Before Any Badge
 
+> **Short answer: what is the best family car in Singapore?** For most families, the **Toyota Sienta Hybrid**: it seats seven yet qualifies for a Cat A COE, and at a modelled S$24,730 a year it is the cheapest car on our ten-year shortlist, S$34,825 less over the decade than the Cat B Toyota Noah. If five seats will do, the **Toyota Corolla Cross Hybrid** is the cheapest five-seater we modelled (S$26,576 a year), and among the mid-size SUVs the **Honda CR-V** has the most usable rear cabin. On a posting with an end date, a **three-year-old car** often beats new: our used CR-V example works out about 18% cheaper per year. Figures are modelled at the 7 October 2026 COE round; the working is below.
+
 Every family car Singapore guide on the first page of Google does the same thing: it ranks cars. Ten models, a photo each, a price that was stale before the page was indexed. That format suits the people writing it, because many of them are dealers or used-car platforms, and a ranked list of stock is a shop window. It does not suit you, because the most expensive decision you will make has nothing to do with which badge tops the list. It is made earlier, usually by accident, and it is worth more over ten years than the gap between any two cars on anyone's ranking.
 
 The decision is which COE category you are shopping in. This page makes that decision first, prices it over ten years, and only then talks about cars.

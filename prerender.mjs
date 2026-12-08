@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseRoutes } from './scripts/routes.mjs';
+import { BEST_FAMILY_CARS_FAQ } from './src/content/bestFamilyCarsFaq.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const BASE = 'https://www.expatautoadviser.com';
@@ -535,27 +536,11 @@ const META = {
     ],
   },
   '/singapore/best-family-cars': {
-    title: `Family Car Singapore 2026: Cat A or Cat B, 10-Year Costs`,
-    desc: `A family car Singapore decision guide for UK expats: Cat A or Cat B, five seats or seven, new or three years old, with a modelled ten-year cost table per shortlist car.`,
+    title: `Best Family Car in Singapore 2026: 7-Seat, SUV & Used`,
+    desc: `What's the best family car in Singapore? Toyota Sienta Hybrid: 7 seats in Cat A, lowest 10-year cost we modelled. Plus best 5-seat, SUV and used picks.`,
     type: `article`,
-    faq: [
-      {
-        q: `What's a realistic budget for a family car in Singapore in 2026?`,
-        a: `New family cars start at ~S$160K all-in for a small SUV or saloon (Honda HR-V, Toyota Corolla Cross), rise to S$200-260K for mid-size SUVs (Toyota RAV4, Honda CR-V, Mazda CX-5), and S$260-340K for premium or 7-seater (Volvo XC60, BMW X3, Toyota Alphard). The "under S$100K new car" search result you may have seen is from pre-COE-spike content and isn't achievable in 2026 — COE alone closed at S$130,001 (Cat A) and S$130,100 (Cat B) in the 7 October 2026 round.`,
-      },
-      {
-        q: `Should UK expat families buy new or used in Singapore?`,
-        a: `For 3-year postings used is almost always the right call. New-car depreciation in years 1-3 is the steepest part of the curve; you won't extract that value before leaving. A 3-year-old Toyota RAV4 or Honda CR-V is modelled at about S$155,000 with 7 years of COE remaining (an illustrative assumption, not a quote) — meaningfully better cost-per-year-of-ownership than buying new and selling at year 3.`,
-      },
-      {
-        q: `Which family car holds value best in Singapore?`,
-        a: `Toyota RAV4 Hybrid leads on resale at year 5 in the mid-SUV segment. Honda CR-V is close behind. Toyota Alphard holds value brutally well across all segments because of strong demand from Japanese parallel-import buyers — a 2-year-old Alphard typically retains 75-85% of its all-in price. European premium SUVs (BMW X3, Mercedes GLC) depreciate faster than Japanese equivalents.`,
-      },
-      {
-        q: `What should I avoid when buying a family car in Singapore?`,
-        a: `Three traps: (1) "cheap" Chinese-brand new cars under S$140K — the new-car price is competitive but resale in SG is unproven and risks 2-3 year postings; (2) parallel-imported Honda Vezel (JDM HR-V) — saves S$15K up front but no SG dealer warranty and weaker resale; (3) Tesla in 2026 — competitive new-car price but high insurance premiums, thin SG service network, and weakening resale. Stick to Japanese-brand authorised dealers for the cleanest 3-year exit picture.`,
-      },
-    ],
+    // Shared with the visible FAQ block on the page — see src/content/bestFamilyCarsFaq.js.
+    faq: BEST_FAMILY_CARS_FAQ,
   },
   '/singapore/true-cost-of-owning-a-car': {
     title: `True Cost of Owning a Car in Singapore 2026 (UK Expat)`,
