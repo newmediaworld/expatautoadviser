@@ -29,9 +29,10 @@
  * --------------------
  *   1. VERCEL_GIT_COMMIT_SHA  — set by Vercel in the build container. Preferred,
  *      because Vercel's clone is shallow and `.git` may be absent or partial.
- *   2. GITHUB_SHA             — if this ever runs under GitHub Actions.
- *   3. `git rev-parse HEAD`   — local builds.
- *   4. "unknown"              — never a guess. The checker treats "unknown" as
+ *   2. CF_PAGES_COMMIT_SHA    — set by Cloudflare Pages in its build container.
+ *   3. GITHUB_SHA             — if this ever runs under GitHub Actions.
+ *   4. `git rev-parse HEAD`   — local builds.
+ *   5. "unknown"              — never a guess. The checker treats "unknown" as
  *                               UNKNOWN, not as a match.
  *
  * Usage: runs automatically via the `prebuild` npm hook. Also `node scripts/write-build-info.mjs`.
@@ -73,6 +74,9 @@ function main() {
   if (env.VERCEL_GIT_COMMIT_SHA) {
     commit = env.VERCEL_GIT_COMMIT_SHA.trim();
     commitSource = "VERCEL_GIT_COMMIT_SHA";
+  } else if (env.CF_PAGES_COMMIT_SHA) {
+    commit = env.CF_PAGES_COMMIT_SHA.trim();
+    commitSource = "CF_PAGES_COMMIT_SHA";
   } else if (env.GITHUB_SHA) {
     commit = env.GITHUB_SHA.trim();
     commitSource = "GITHUB_SHA";
@@ -106,12 +110,15 @@ function main() {
 
   const branch =
     env.VERCEL_GIT_COMMIT_REF ||
+    env.CF_PAGES_BRANCH ||
     env.GITHUB_REF_NAME ||
     git(["rev-parse", "--abbrev-ref", "HEAD"]) ||
     "unknown";
 
   const buildEnv = env.VERCEL
     ? `vercel:${env.VERCEL_ENV || "unknown"}`
+    : env.CF_PAGES
+      ? `cloudflare-pages:${env.CF_PAGES_BRANCH || "unknown"}`
     : env.GITHUB_ACTIONS
       ? "github-actions"
       : "local";

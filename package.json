@@ -7,11 +7,12 @@
     "dev": "vite",
     "gen:vercel": "node scripts/gen-vercel-config.mjs",
     "prebuild": "node scripts/write-build-info.mjs || true && node scripts/gen-vercel-config.mjs --check",
-    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir .ssr && node prerender.mjs",
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir .ssr && node prerender.mjs && node scripts/gen-cloudflare-config.mjs",
     "preview": "vite preview",
     "verify-deploy": "bash scripts/verify-deploy.sh",
     "seo:audit": "node ../../SHARED/scripts/seo-page-audit.mjs --site=eaa",
-    "seo:audit:strict": "node ../../SHARED/scripts/seo-page-audit.mjs --site=eaa --strict"
+    "seo:audit:strict": "node ../../SHARED/scripts/seo-page-audit.mjs --site=eaa --strict",
+    "build:cloudflare": "CF_PAGES=1 npm run build"
   },
   "dependencies": {
     "react": "^18.2.0",
