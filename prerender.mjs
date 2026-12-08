@@ -761,6 +761,11 @@ const META = {
     desc: `ExpatAutoAdviser's affiliate disclosure: which articles contain affiliate links, how we choose partners, and our editorial independence policy.`,
     type: `website`,
   },
+  '/advertise': {
+    title: `Advertise and Partner with ExpatAutoAdviser`,
+    desc: `Sponsored articles, link placements and referral partnerships on ExpatAutoAdviser, the car guide for expats in Singapore and Hong Kong. Rates and rules.`,
+    type: `website`,
+  },
 };
 
 // ---- Build-time validation: every ROUTE must have a META entry ----

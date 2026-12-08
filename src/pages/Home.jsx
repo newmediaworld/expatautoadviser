@@ -361,6 +361,7 @@ export default function Home() {
           <Link to="/terms" style={{ color: '#9ca3af', textDecoration: 'none' }}>Terms</Link>
           <Link to="/cookies" style={{ color: '#9ca3af', textDecoration: 'none' }}>Cookies</Link>
           <Link to="/affiliate-disclosure" style={{ color: '#9ca3af', textDecoration: 'none' }}>Disclosure</Link>
+          <Link to="/advertise" style={{ color: '#9ca3af', textDecoration: 'none' }}>Advertise</Link>
         </div>
       </footer>
     </div>

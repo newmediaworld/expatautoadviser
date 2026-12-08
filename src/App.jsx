@@ -54,6 +54,7 @@ import Terms from './pages/legal/Terms';
 import Cookies from './pages/legal/Cookies';
 import AffiliateDisclosure from './pages/legal/AffiliateDisclosure';
 import Contact from './pages/legal/Contact';
+import Advertise from './pages/legal/Advertise';
 import NotFound from './pages/NotFound';
 import CookieConsent from './components/CookieConsent';
 import ScrollToTop from './components/ScrollToTop';
@@ -192,6 +193,7 @@ export function AppRoutes() {
       <Route path="/cookies" element={<Cookies />} />
       <Route path="/affiliate-disclosure" element={<AffiliateDisclosure />} />
       <Route path="/contact" element={<Contact />} />
+      <Route path="/advertise" element={<Advertise />} />
 
       {/* Redirects from old /hongkong paths to /hong-kong */}
       <Route path="/hongkong" element={<Navigate to="/hong-kong" replace />} />
